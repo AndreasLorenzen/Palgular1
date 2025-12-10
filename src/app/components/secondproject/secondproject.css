@@ -1,0 +1,69 @@
+.secondproject {
+    margin-top: 30px;
+    text-align: left;
+    background-color: white;
+    max-width: auto;
+    padding : 10px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+    height: auto;
+}
+
+#secondproject-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.secondproject-main-text {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+
+.button-group {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.secondproject-button, 
+.secondproject-video-button {
+    padding: 12px, 25px;
+    border: none;
+    border-radius: 8px;
+    
+    font-size: 1rem;
+    font-weight: bold;
+    text-align: center;
+
+    cursor: pointer;
+    transition: all 0.2 ease-in-out;
+
+    margin-top: 0;
+    margin-left: 0;
+
+    flex-grow: 1;
+}
+
+.secondproject-button {
+    background-color: #333;
+    color: white;
+}
+
+.secondproject-button:hover {
+    background-color: #555;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transform: translate(-2px);
+}
+
+.secondproject-video-button {
+    background-color: #ff0000;
+    color: white;
+}
+
+.secondproject-video-button:hover {
+    background-color: #cc0000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transform: translate(-2px);
+}

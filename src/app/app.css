@@ -1,0 +1,53 @@
+/* ---------------------------------------------------- */
+/* A) CENTRERING OG MAKSIMAL BREDDE (UX) */
+/* ---------------------------------------------------- */
+.page-container {
+    /* Begræns bredden for at undgå at indhold strækker sig for langt */
+    max-width: 1200px; 
+    /* Centrerer containeren i midten af skærmen */
+    margin: 0 auto; 
+    /* Lidt luft rundt om indholdet */
+    padding: 20px; 
+}
+
+/* ---------------------------------------------------- */
+/* B) STYLE TOPBAREN (Fuld bredde) */
+/* ---------------------------------------------------- */
+/* Du skal style topbaren i dens EGEN CSS-fil (topbar.component.css) 
+   Men her er et eksempel på, hvordan den skal være fuld bredde: */
+app-topbar {
+    display: block; /* Gør Topbaren til et blok-element (fylder hele bredden) */
+    width: 100%;    /* Sikrer, at den fylder 100% af forælderen (body) */
+    /* Tilføj farver og padding her (helst i topbar.component.css) */
+    /* background-color: #333; */
+    /* color: white; */
+    /* padding: 15px 0; */
+}
+
+
+/* ---------------------------------------------------- */
+/* C) RESTEN AF LAYOUTET (Uændret Flexbox) */
+/* ---------------------------------------------------- */
+.project-grid {
+    display: flex;       
+    gap: 30px;           
+    margin-top: 50px;    
+    justify-content: center; 
+}
+/* ... resten af Flexbox-koden fra før ... */
+
+
+
+
+@media (max-width: 768px) {
+    /* Målet: Skift fra række (row) til kolonne (column) */
+    .project-grid {
+        flex-direction: column; /* Stabler boksene lodret oven på hinanden */
+        gap: 20px;              /* Lidt mindre afstand mellem stakkede elementer */
+    }
+
+    /* Valgfrit: Gør Topbaren lidt mindre for at spare plads på mobil */
+    app-topbar .topbar-content {
+        padding: 10px 15px;
+    }
+}

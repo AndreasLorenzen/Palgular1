@@ -1,0 +1,54 @@
+.firstproject {
+    margin-top: 30px;
+    text-align: left;
+    background-color: white;
+    max-width: auto;
+    padding : 10px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+    height: auto;
+}
+
+#firstproject-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.firstproject-main-text {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+
+.button-group {
+    display: flex;
+    margin-top: 25px;
+}
+
+.btn-github {
+    padding: 12px, 25px;
+    border: none;
+    border-radius: 8px;
+    
+    font-size: 1rem;
+    font-weight: bold;
+    text-align: center;
+
+    background-color: #333;
+    color: white;
+
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+
+    flex-grow: 0;
+}
+
+
+.btn-github:hover {
+    background-color: #555;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+
+

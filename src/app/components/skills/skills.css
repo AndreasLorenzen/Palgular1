@@ -1,0 +1,74 @@
+/* Styling for containeren (som før) */
+.skills-icon-container {
+    display: flex;
+    gap: 15px; 
+    margin-top: 20px;
+    align-items: center; 
+    justify-content: center; 
+}
+
+/* 1. Den nye "boks" omkring hvert ikon */
+.icon-wrapper {
+    /* Sikrer, at boksen har samme synlige dimensioner som ikonet */
+    width: 40px; 
+    height: 40px; 
+    /* Giver en blød overgang til hover-tilstanden */
+    transition: background-color 0.3s ease-in-out, transform 0.3s ease-in-out; 
+    /* Centrerer ikonet inde i boksen */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer; /* Indikerer at man kan interagere med den */
+}
+
+/* 2. Styling af selve ikonet (samme størrelse, men nu inde i .icon-wrapper) */
+.skills-icon {
+    width: 35px; /* Lidt mindre end boksen (40px) */
+    height: 35px; 
+    object-fit: contain;
+    /* Sikrer, at farven ændres blødt */
+    transition: filter 0.3s ease-in-out; 
+}
+
+/* 3. HOVER-EFFEKTEN */
+.icon-wrapper:hover {
+    /* Laver den sorte baggrundsboks */
+    background-color: black; 
+    
+    /* Tilføjer en let 3D-effekt */
+    transform: translateY(-2px); 
+    
+    /* Afrundede hjørner på boksen */
+    border-radius: 5px; 
+    
+    /* Tilføjer en skygge til boksen */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* 4. FARVE-INVERTERING: Bytter sort og hvidt i SVG'en ved hover */
+.icon-wrapper:hover .skills-icon {
+    /* VIGTIGT: Inverterer farverne (sort bliver hvidt) */
+    filter: invert(100%); 
+}
+
+.skills-text-container {
+    margin-top: 30px;
+    text-align: left;
+    background-color: white;
+    max-width: auto;
+    padding : 10px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+    height: auto;
+}
+
+.skills-text-bold, #skills-text3 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.skills-text-main, .skills-text-main2 {
+    font-size: 16px;
+    line-height: 1.5;
+}
